@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greek Roleplay | Roblox ERLC</title>
+    <style>
+        /* --- BLUE THEME COLORS & PALETTE --- */
+        :root {
+            --main-blue: #0A84FF;
+            --dark-blue: #002D62;
+            --bg-dark: #0B132B;
+            --card-blue: #1C2541;
+            --text-light: #F0F4F8;
+            --accent-cyan: #00B4D8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        header {
+            background: linear-gradient(135deg, var(--dark-blue), var(--bg-dark));
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid var(--main-blue);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            color: var(--accent-cyan);
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-cyan);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(rgba(11, 19, 43, 0.7), rgba(11, 19, 43, 0.9)), 
+                        url('https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            padding: 100px 20px;
+            text-align: center;
+            border-bottom: 2px solid rgba(10, 132, 255, 0.2);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            text-shadow: 0px 4px 10px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #A5D8FF;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--main-blue);
+            color: white;
+            padding: 12px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 25px;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(10, 132, 255, 0.4);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #0066CC;
+            transform: translateY(-3px);
+        }
+
+        /* --- MAIN CONTENT SECTIONS --- */
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            font-size: 32px;
+            color: var(--accent-cyan);
+            margin-bottom: 25px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* --- DEPARTMENTS GRID --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background-color: var(--card-blue);
+            border-left: 5px solid var(--main-blue);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #ffffff;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* --- SERVER RULES LIST --- */
+        .rules-list {
+            background-color: var(--card-blue);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .rules-list li {
+            list-style: none;
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+            font-size: 18px;
+        }
+
+        .rules-list li::before {
+            content: "🔹";
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #050A18;
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 3px solid var(--dark-blue);
+            color: #7A889B;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        .social-icons a {
+            color: var(--main-blue);
+            font-size: 24px;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 🧭 HEADER / NAVIGATION -->
+    <header>
+        <div class="logo">🇬🇷 Greek <span>Roleplay</span></div>
+        <nav>
+            <a href="#about">ℹ️ About</a>
+            <a href="#departments">🚓 Departments</a>
+            <a href="#rules">📜 Rules</a>
+            <a href="#join">🔗 Join Us</a>
+        </nav>
+    </header>
+
+    <!-- 🚀 HERO SECTION -->
+    <div class="hero">
+        <h1>Welcome to Greek Roleplay 🇬🇷✨</h1>
+        <p>The ultimate Greek gaming experience in Roblox Emergency Response: Liberty County. High-quality roleplay, active staff, and realistic operations!</p>
+        <a href="https://www.roblox.com/" target="_blank" class="btn">🎮 Play Now on Roblox</a>
+    </div>
+
+    <div class="container">
+
+        <!-- ℹ️ ABOUT SECTION -->
+        <section id="about">
+            <h2>👋 About Our Server</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto; font-size: 18px; color: #CDD6F4;">
+                Greek Roleplay brings the beautiful atmosphere of Greece straight into ERLC. Whether you want to enforce the law as a police officer, save lives in the medical crew, or run your own business as a civilian, we have a place for you! Join our thriving community today.
+            </p>
+        </section>
+
+        <!-- 🚓 DEPARTMENTS SECTION -->
+        <section id="departments">
+            <h2>🛡️ Server Departments</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>🚓 Ελληνική Αστυνομία</h3>
+                    <p>Protect and serve the citizens. Join the Greek Police department to keep the streets safe from criminals and respond to emergency calls.</p>
+                </div>
+                <div class="card">
+                    <h3>🚒 Πυροσβεστικό Σώμα</h3>
+                    <p>Fight dangerous fires, handle rescue operations, and protect the infrastructure of our city. Fast response times required!</p>
+                </div>
+                <div class="card">
+                    <h3>🚑 ΕΚΑΒ (Ambulance)</h3>
+                    <p>Be the first line of medical defense. Heal injured players, transport patients to the hospital, and save lives every day.</p>
+                </div>
+                <div class="card">
+                    <h3>🚗 Citizens / Civilians</h3>
+                    <p>Start a legal business, work at the local shops, or live a casual life. The economy and story of the city depend completely on you!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 📜 RULES SECTION -->
+        <section id="rules">
+            <h2>📜 Server Rules</h2>
+            <div class="rules-list">
+                <ul>
+                    <li><strong>Respect Everyone:</strong> Treat all players and staff members with respect. Toxic behavior is not tolerated.</li>
+                    <li><strong>Fail Roleplay (FRP):</strong> Always stay in character and value your life. Unrealistic actions will result in a kick/ban.</li>
+                    <li><strong>Listen to Staff:</strong> The server moderators and administrators have the final say in disputes.</li>
+                    <li><strong>No Exploiting/Cheating:</strong> Using third-party software or glitches gives an unfair advantage and results in a permanent ban.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 🔗 JOIN SECTION -->
+        <section id="join" style="text-align: center;">
+            <h2>🌐 Connect With Us</h2>
+            <p style="margin-bottom: 20px; font-size: 18px;">Don't miss out on updates, giveaways, and staff applications! Join our community spaces:</p>
+            <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+                <a href="https://discord.com" target="_blank" class="btn" style="background-color: #5865F2; box-shadow: 0 4px 15px rgba(88, 101, 242, 0.4);">💬 Discord Server</a>
+                <a href="https://www.roblox.com" target="_blank" class="btn" style="background-color: #001F3F; box-shadow: 0 4px 15px rgba(0, 31, 63, 0.4);">👥 Roblox Group</a>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- 👤 FOOTER -->
+    <footer>
+        <p>&copy; 2026 Greek Roleplay - Roblox ERLC. All Rights Reserved.</p>
+        <p>Made with 💙 for the Greek Community.</p>
+    </footer>
+
+</body>
+</html>
